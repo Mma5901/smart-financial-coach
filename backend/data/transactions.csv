@@ -1,0 +1,59 @@
+date,amount,merchant,category,account,type
+2025-08-01,2500.00,Acme Payroll,Income,Checking,credit
+2025-08-02,-45.20,Blue Bottle Coffee,Food & Drink,Checking,debit
+2025-08-03,-120.00,Netflix.com,Entertainment,Checking,debit
+2025-08-05,-68.45,Whole Foods,Groceries,Checking,debit
+2025-08-06,-15.30,Starbucks,Food & Drink,Checking,debit
+2025-08-08,-80.00,AT&T Wireless,Utilities,Checking,debit
+2025-08-10,-35.99,Spotify,Entertainment,Checking,debit
+2025-08-12,-120.00,Netflix,Entertainment,Checking,debit
+2025-08-13,-210.00,United Airlines,Travel,Checking,debit
+2025-08-15,-95.00,Chevron,Transport,Checking,debit
+2025-08-16,-45.00,Amazon Prime,Shopping,Checking,debit
+2025-08-18,-54.30,Trader Joe's,Groceries,Checking,debit
+2025-08-20,-120.00,Netflix.com,Entertainment,Checking,debit
+2025-08-22,-28.40,Chipotle,Food & Drink,Checking,debit
+2025-08-24,-67.10,Whole Foods,Groceries,Checking,debit
+2025-08-26,-9.99,Apple iCloud,Subscriptions,Checking,debit
+2025-08-27,-12.50,Starbucks,Food & Drink,Checking,debit
+2025-08-29,-120.00,NETFLIX,Entertainment,Checking,debit
+2025-08-31,-85.00,Shell,Transport,Checking,debit
+2025-09-01,2600.00,Acme Payroll,Income,Checking,credit
+2025-09-02,-52.10,Blue Bottle,Food & Drink,Checking,debit
+2025-09-03,-120.00,Netflix.com,Entertainment,Checking,debit
+2025-09-04,-72.90,Whole Foods,Groceries,Checking,debit
+2025-09-05,-14.10,Starbucks,Food & Drink,Checking,debit
+2025-09-07,-79.00,AT&T Wireless,Utilities,Checking,debit
+2025-09-09,-35.99,Spotify,Entertainment,Checking,debit
+2025-09-10,-18.50,Uber,Transport,Checking,debit
+2025-09-12,-45.00,Amazon Prime,Shopping,Checking,debit
+2025-09-13,-60.00,Gym Pro,Health,Checking,debit
+2025-09-15,-12.50,Starbucks,Food & Drink,Checking,debit
+2025-09-16,-58.70,Trader Joe's,Groceries,Checking,debit
+2025-09-18,-120.00,Netflix,Entertainment,Checking,debit
+2025-09-20,-22.80,Chipotle,Food & Drink,Checking,debit
+2025-09-22,-9.99,Apple iCloud,Subscriptions,Checking,debit
+2025-09-24,-69.30,Whole Foods,Groceries,Checking,debit
+2025-09-27,-7.99,Calm App,Subscriptions,Checking,debit
+2025-09-29,-120.00,NETFLIX,Entertainment,Checking,debit
+2025-09-30,-90.00,Shell,Transport,Checking,debit
+2025-10-01,2550.00,Acme Payroll,Income,Checking,credit
+2025-10-02,-60.30,Blue Bottle Coffee,Food & Drink,Checking,debit
+2025-10-03,-120.00,Netflix.com,Entertainment,Checking,debit
+2025-10-04,-75.40,Whole Foods,Groceries,Checking,debit
+2025-10-05,-14.80,Starbucks,Food & Drink,Checking,debit
+2025-10-07,-80.00,AT&T Wireless,Utilities,Checking,debit
+2025-10-08,-35.99,Spotify,Entertainment,Checking,debit
+2025-10-09,-22.50,Uber,Transport,Checking,debit
+2025-10-11,-45.00,Amazon Prime,Shopping,Checking,debit
+2025-10-12,-60.00,Gym Pro,Health,Checking,debit
+2025-10-14,-12.50,Starbucks,Food & Drink,Checking,debit
+2025-10-15,-62.10,Trader Joe's,Groceries,Checking,debit
+2025-10-17,-120.00,Netflix,Entertainment,Checking,debit
+2025-10-19,-26.00,Chipotle,Food & Drink,Checking,debit
+2025-10-21,-9.99,Apple iCloud,Subscriptions,Checking,debit
+2025-10-23,-70.50,Whole Foods,Groceries,Checking,debit
+2025-10-26,-7.99,Calm App,Subscriptions,Checking,debit
+2025-10-28,-120.00,NETFLIX,Entertainment,Checking,debit
+2025-10-30,-88.00,Shell,Transport,Checking,debit
+2025-10-31,-230.00,Best Buy,Shopping,Checking,debit

@@ -5,7 +5,7 @@ Author: Mitali Admuthe
 ## Overview
 Smart Financial Coach is a lightweight, web app that transforms transaction data into clear, personalized insights. It targets users who want better money habits but feel overwhelmed by generic budgeting tools.
 
-Demo Video (presentation): `https://youtu.be/Vg9xNQl5sVM`
+Demo Video (presentation): [https://youtu.be/Vg9xNQl5sVM](https://youtu.be/Vg9xNQl5sVM)
 
 ## Features
 - **Intelligent Spending Insights**: K-Means clustering + rolling trend analysis to highlight spending patterns and spikes.
